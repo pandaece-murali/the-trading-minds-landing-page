@@ -253,7 +253,7 @@ export default function Home() {
 
             <div className="hero-info">
               <div><CalendarDays /><span><strong>Webinar dates:</strong> 10, 11 and 12 January 2027</span></div>
-              <div><Clock3 /><span><strong>Session timings:</strong> 10 &amp; 11 January at 7:30 PM IST · 12 January at 9:00 AM and 7:30 PM IST</span></div>
+              <div><Clock3 /><span><strong>Time:</strong> 10–11 Jan: 7:30 PM · 12 Jan: 9 AM &amp; 7:30 PM IST</span></div>
               <div><Video /><span><strong>Join online:</strong> Live on Zoom</span></div>
             </div>
 
@@ -482,8 +482,7 @@ export default function Home() {
       <div className="mobile-sticky">
         <div className="fixed-cta-details">
           <span className="fixed-cta-title"><span className="webinar-highlight">3-Day Webinar · Kannada &amp; English</span></span>
-          <div><CalendarDays size={16} aria-hidden="true" /><span>10, 11, 12 January 2027</span></div>
-          <div><Clock3 size={16} aria-hidden="true" /><span>10 &amp; 11 Jan: 7:30 PM · 12 Jan: 9 AM &amp; 7:30 PM IST</span></div>
+          <div><CalendarDays size={16} aria-hidden="true" /><span>10–12 Jan 2027</span></div>
         </div>
         <RegisterButton icon={ArrowRight} iconTone="coral">Join Now · ₹99</RegisterButton>
       </div>

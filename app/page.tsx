@@ -206,8 +206,8 @@ export default function Home() {
     <main>
       <div className="top-marquee">
         <div className="top-marquee-track">
-          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11, 12 January 2027 · 7:30 PM IST (12 January: 9:00 AM session ಕೂಡ) · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
-          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11, 12 January 2027 · 7:30 PM IST (12 January: 9:00 AM session ಕೂಡ) · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11 &amp; 12 January 2027 · 10 &amp; 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM and 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11 &amp; 12 January 2027 · 10 &amp; 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM and 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
         </div>
       </div>
 
@@ -252,9 +252,9 @@ export default function Home() {
             </p>
 
             <div className="hero-info">
-              <div><CalendarDays /><span>10, 11, 12 January 2027</span></div>
-              <div><Clock3 /><span>7:30 PM IST (12 January: 9:00 AM session ಕೂಡ)</span></div>
-              <div><Video /><span>Live on Zoom</span></div>
+              <div><CalendarDays /><span><strong>Webinar dates:</strong> 10, 11 and 12 January 2027</span></div>
+              <div><Clock3 /><span><strong>Session timings:</strong> 10 &amp; 11 January at 7:30 PM IST · 12 January at 9:00 AM and 7:30 PM IST</span></div>
+              <div><Video /><span><strong>Join online:</strong> Live on Zoom</span></div>
             </div>
 
             <div className="hero-price">
@@ -265,7 +265,9 @@ export default function Home() {
             <div className="hero-trust">
               <ShieldCheck size={19} />
               <div>
-                <strong>SEBI Registered Research Analyst · Reg. No. INH000023700 · BSE Enlistment No. 6804.</strong>
+                <strong>SEBI Registered Research Analyst</strong>
+                <p>Reg. No. INH000023700</p>
+                <p>BSE Enlistment No. 6804.</p>
                 <p>Education only, investment advice ಅಲ್ಲ.</p>
               </div>
             </div>
@@ -331,7 +333,7 @@ export default function Home() {
       <section className="section audience" id="about">
         <div className="container audience-grid">
           <div>
-            <h2>Who it is for</h2>
+            <h2 className="audience-focus-heading">Who is this webinar for?</h2>
             <div className="audience-list">
               <div><span className="audience-icon"><GraduationCap /></span><div><p><HighlightText text="Stock market basics ಕಲಿಯಲು ಬಯಸುವ beginners" /></p></div></div>
               <div><span className="audience-icon"><Users /></span><div><p><HighlightText text="Working professionals ಮತ್ತು business owners" /></p></div></div>
@@ -341,7 +343,7 @@ export default function Home() {
           </div>
 
           <div className="not-included">
-            <h2>What this webinar is not</h2>
+            <h2 className="not-for-heading">This webinar is not for:</h2>
             <div className="not-item"><div><p><HighlightText text="Stock tips ಅಥವಾ trading signals ಇಲ್ಲ" /></p></div></div>
             <div className="not-item"><div><p><HighlightText text="Buy/sell recommendations ಇಲ್ಲ" /></p></div></div>
             <div className="not-item"><div><p><HighlightText text="Profit ಅಥವಾ returns ನ promise ಇಲ್ಲ" /></p></div></div>
@@ -481,7 +483,7 @@ export default function Home() {
         <div className="fixed-cta-details">
           <span className="fixed-cta-title"><span className="webinar-highlight">3-Day Webinar · Kannada &amp; English</span></span>
           <div><CalendarDays size={16} aria-hidden="true" /><span>10, 11, 12 January 2027</span></div>
-          <div><Clock3 size={16} aria-hidden="true" /><span>7:30 PM IST</span></div>
+          <div><Clock3 size={16} aria-hidden="true" /><span>10 &amp; 11 Jan: 7:30 PM · 12 Jan: 9 AM &amp; 7:30 PM IST</span></div>
         </div>
         <RegisterButton icon={ArrowRight} iconTone="coral">Join Now · ₹99</RegisterButton>
       </div>

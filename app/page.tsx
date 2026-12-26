@@ -391,6 +391,8 @@ export default function Home() {
                     alt={index >= galleryImages.length ? "" : `The Trading Minds educational gallery ${index + 1}`}
                     fill
                     quality={70}
+                    unoptimized
+                    loading="eager"
                     sizes="(max-width: 768px) 78vw, 320px"
                     className="cover-image"
                   />

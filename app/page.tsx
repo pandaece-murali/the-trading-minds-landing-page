@@ -228,7 +228,7 @@ export default function Home() {
             <a href="#curriculum" onClick={closeMenu}>Curriculum</a>
             <a href="#educators" onClick={closeMenu}>Educators</a>
             <a href="#faq" onClick={closeMenu}>FAQ</a>
-            <RegisterButton className="nav-register" icon={ArrowUpRight} iconTone="blue">Register · ₹99</RegisterButton>
+            <RegisterButton className="nav-register" icon={ArrowUpRight} iconTone="blue">Register Now · ₹99</RegisterButton>
           </nav>
 
           <button
@@ -258,7 +258,7 @@ export default function Home() {
 
             <div className="hero-price">
               <h2 className="hero-fee"><span className="hero-fee-label">Fee</span><del aria-label="Original fee ₹499">₹499</del><strong>₹99</strong></h2>
-              <RegisterButton icon={Video} iconTone="cyan">Join the Webinar · ₹99</RegisterButton>
+              <RegisterButton icon={Video} iconTone="cyan">Enroll Now · ₹99</RegisterButton>
             </div>
 
             <div className="hero-trust">
@@ -346,7 +346,7 @@ export default function Home() {
             <div className="not-item"><div><p><HighlightText text="Stock tips ಅಥವಾ trading signals ಇಲ್ಲ" /></p></div></div>
             <div className="not-item"><div><p><HighlightText text="Buy/sell recommendations ಇಲ್ಲ" /></p></div></div>
             <div className="not-item"><div><p><HighlightText text="Profit ಅಥವಾ returns ನ promise ಇಲ್ಲ" /></p></div></div>
-            <RegisterButton icon={BadgeCheck} iconTone="green">Register Now · ₹99</RegisterButton>
+            <RegisterButton icon={BadgeCheck} iconTone="green">Join Now · ₹99</RegisterButton>
           </div>
         </div>
       </section>
@@ -406,7 +406,7 @@ export default function Home() {
 
       {/* REGISTRATION CTA */}
       <section className="registration-section">
-        <div className="container registration-inner"><RegisterButton icon={UserPlus} iconTone="purple">Sign Up · ₹99</RegisterButton></div>
+        <div className="container registration-inner"><RegisterButton icon={UserPlus} iconTone="purple">Enroll Now · ₹99</RegisterButton></div>
       </section>
 
       {/* FAQ */}

@@ -2041,6 +2041,10 @@ button {
   background: #FFFFFF0D;
 }
 
+.thanks-schedule {
+  grid-column: span 2;
+}
+
 .thanks-event-details article > svg {
   flex: 0 0 22px;
   color: #FFC247;
@@ -2522,6 +2526,10 @@ button {
   .thanks-event-details article {
     min-height: 66px;
     padding: 11px 13px;
+  }
+
+  .thanks-schedule {
+    grid-column: auto;
   }
 
   .thanks-event-details strong {

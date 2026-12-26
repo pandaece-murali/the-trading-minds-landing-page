@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 
@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   title: "The Trading Minds",
   description:
     "Market basics, chart reading ಮತ್ತು risk management. Beginners ಗಾಗಿ simple ಆಗಿ.",
+};
+
+export const viewport: Viewport = {
+  colorScheme: "only light",
+  themeColor: "#FFFFFF",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

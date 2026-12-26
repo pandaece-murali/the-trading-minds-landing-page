@@ -206,8 +206,8 @@ export default function Home() {
     <main>
       <div className="top-marquee">
         <div className="top-marquee-track">
-          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11 &amp; 12 January 2027 · 10 &amp; 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM and 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
-          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10, 11 &amp; 12 January 2027 · 10 &amp; 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM and 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10 Jan: 7:30 PM IST · 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10 Jan: 7:30 PM IST · 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
         </div>
       </div>
 
@@ -246,14 +246,13 @@ export default function Home() {
         <div className="container hero-grid">
           <div className="hero-content">
             <div className="eyebrow"><Languages size={17} aria-hidden="true" /><span className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</span></div>
-            <h1><span className="hero-keyword hero-keyword--market">Stock market</span> ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ? <span className="hero-keyword hero-keyword--language">ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ</span> ಕಲಿಯಿರಿ.</h1>
+            <h1><span className="hero-keyword hero-keyword--market">Stock Market</span> ಹೇಗೆ work ಆಗುತ್ತದೆ ?? <span className="hero-keyword hero-keyword--language">ಕನ್ನಡದಲ್ಲಿ</span> ಕಲಿಯಿರಿ..</h1>
             <p className="hero-description">
               <HighlightText text="Market basics, chart reading ಮತ್ತು risk management. Beginners ಗಾಗಿ simple ಆಗಿ." />
             </p>
 
             <div className="hero-info">
-              <div><CalendarDays /><span><strong>Webinar dates:</strong> 10, 11 and 12 January 2027</span></div>
-              <div><Clock3 /><span><strong>Time:</strong> 10–11 Jan: 7:30 PM · 12 Jan: 9 AM &amp; 7:30 PM IST</span></div>
+              <div><CalendarDays /><span><strong>Webinar schedule:</strong><br />10th Jan – 7:30 PM IST<br />11th Jan – 7:30 PM IST<br />12th Jan – 9:00 AM &amp; 7:30 PM IST</span></div>
               <div><Video /><span><strong>Join online:</strong> Live on Zoom</span></div>
             </div>
 

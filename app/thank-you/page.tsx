@@ -88,13 +88,14 @@ export default function ThankYouPage() {
             Your seat has been successfully reserved. We&apos;re excited to have you with us!
           </p>
           <div className="thanks-event-details">
-            <article>
+            <article className="thanks-schedule">
               <CalendarDays aria-hidden="true" />
-              <span><small>Dates</small><strong>10th, 11th, 12th Jan&apos; 2027</strong></span>
-            </article>
-            <article>
-              <Clock3 aria-hidden="true" />
-              <span><small>Time</small><strong>7:30 PM IST</strong></span>
+              <span>
+                <small>Dates &amp; times</small>
+                <strong>10th Jan – 7:30 PM IST</strong>
+                <strong>11th Jan – 7:30 PM IST</strong>
+                <strong>12th Jan – 9:00 AM &amp; 7:30 PM IST</strong>
+              </span>
             </article>
             <article>
               <Video aria-hidden="true" />

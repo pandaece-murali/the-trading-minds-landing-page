@@ -2206,9 +2206,23 @@ button {
     line-height: 1.05;
   }
 
+  .mobile-sticky .fixed-cta-title {
+    font-size: 9px;
+    line-height: 1.05;
+  }
+
+  .mobile-sticky .fixed-cta-title .webinar-highlight {
+    padding: 0.04em 0.16em;
+    border-radius: 3px;
+  }
+
   .fixed-cta-details > div {
     gap: 4px;
     line-height: 1.1;
+  }
+
+  .fixed-cta-details > div span {
+    font-size: 10.2px;
   }
 
   .fixed-cta-details svg {
@@ -2231,7 +2245,7 @@ button {
     min-height: 46px;
     flex: 0 0 150px;
     max-width: 150px;
-    font-size: 13.4px;
+    font-size: 12px;
     padding-left: 10px;
     gap: 4px;
   }

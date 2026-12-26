@@ -477,7 +477,7 @@ export default function Home() {
       {/* MOBILE STICKY REGISTER */}
       <div className="mobile-sticky">
         <div className="fixed-cta-details">
-          <strong className="fixed-cta-title"><span className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</span></strong>
+          <strong className="fixed-cta-title"><span className="webinar-highlight">3-Day Webinar · Kannada &amp; English</span></strong>
           <div><CalendarDays size={16} aria-hidden="true" /><span>10, 11, 12 January 2027</span></div>
           <div><Clock3 size={16} aria-hidden="true" /><span>7:30 PM IST</span></div>
         </div>

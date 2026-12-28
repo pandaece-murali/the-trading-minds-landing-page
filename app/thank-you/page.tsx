@@ -170,7 +170,7 @@ export default function ThankYouPage() {
           <p>Have a question about the webinar or your registration? Our team is here to help.</p>
         </div>
         <div className="thanks-support-grid">
-          <a href="https://api.whatsapp.com/send/?phone=918951456331&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noreferrer">
+          <a href="https://wa.me/918951456331?text=Hi%2C%20I%20have%20a%20question%20about%20The%20Trading%20Minds%20webinar.%20Please%20help%20me." target="_blank" rel="noreferrer">
             <MessageCircle aria-hidden="true" />
             <span><small>WhatsApp</small><strong>+91 8951456331</strong><em>Chat with Us</em></span>
             <ArrowRight aria-hidden="true" />

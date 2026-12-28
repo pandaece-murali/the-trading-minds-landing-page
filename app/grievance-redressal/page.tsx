@@ -23,7 +23,7 @@ export default function GrievanceRedressalPage() {
       <h2>2. How to Submit a Complaint</h2>
       <p>Participants may submit a grievance through the following channels:</p>
       <p><strong>Email:</strong> <a href="mailto:contact@thetradingminds.com">contact@thetradingminds.com</a></p>
-      <p><strong>WhatsApp / Phone:</strong> +91 7483670128</p>
+      <p><strong>WhatsApp / Phone:</strong> +91 8951456331</p>
       <p><strong>Business Hours:</strong> Monday to Saturday, 10:00 AM to 7:00 PM IST.</p>
       <p><strong>Postal Address:</strong> No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601</p>
 
@@ -56,7 +56,7 @@ export default function GrievanceRedressalPage() {
       <p><strong>Name:</strong> Anushruth Manchi</p>
       <p><strong>Designation:</strong> Grievance Officer</p>
       <p><strong>Email:</strong> <a href="mailto:grievance@thetradingminds.com">grievance@thetradingminds.com</a></p>
-      <p><strong>Phone:</strong> +91 7483670128</p>
+      <p><strong>Phone:</strong> +91 8951456331</p>
       <p><strong>Office Address:</strong> No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601</p>
 
       <h2>6. Securities Market-Related Complaints</h2>
@@ -80,7 +80,7 @@ export default function GrievanceRedressalPage() {
       <p><strong>The Trading Minds</strong></p>
       <p>Email: <a href="mailto:contact@thetradingminds.com">contact@thetradingminds.com</a></p>
       <p>Contact Person: Madhuri Dinesh</p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
       <p>Business Hours: Monday to Saturday, 10:00 AM to 7:00 PM IST.</p>
       <p>SEBI Research Analyst Registration Number: INH000023700</p>
       <p>BSE Enlistment Number: 6804</p>

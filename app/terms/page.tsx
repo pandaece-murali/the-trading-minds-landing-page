@@ -24,7 +24,7 @@ export default function TermsPage() {
       <p>BSE Enlistment Number: 6804</p>
       <p>Contact Person: Madhuri Dinesh</p>
       <p>Contact: contact@thetradingminds.com</p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
       <p>Website: <a href="https://www.thetradingminds.com/" target="_blank" rel="noopener noreferrer">https://www.thetradingminds.com/</a></p>
 
       <h2>2. Nature of Services</h2>
@@ -109,7 +109,7 @@ export default function TermsPage() {
       <p>For questions regarding these Terms:</p>
       <p><strong>The Trading Minds</strong></p>
       <p>Email: contact@thetradingminds.com</p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
       <p>Business Hours: Monday to Saturday, 10:00 AM to 7:00 PM IST.</p>
       <p><strong>SEBI Research Analyst Registration Number: INH000023700</strong></p>
       <p>

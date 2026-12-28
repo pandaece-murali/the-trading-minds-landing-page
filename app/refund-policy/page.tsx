@@ -39,7 +39,7 @@ export default function RefundPolicyPage() {
       <h2>9. How to Request a Refund</h2>
       <p>To submit a refund request, contact:</p>
       <p>Email: <a href="mailto:contact@thetradingminds.com">contact@thetradingminds.com</a></p>
-      <p>WhatsApp / Phone: +91 7483670128</p>
+      <p>WhatsApp / Phone: +91 8951456331</p>
       <p>Please provide:</p>
       <ul>
         <li>Full name used during registration.</li>
@@ -54,7 +54,7 @@ export default function RefundPolicyPage() {
       <p>Monday to Saturday</p>
       <p>10:00 AM – 7:00 PM IST</p>
       <p>Email: <a href="mailto:contact@thetradingminds.com">contact@thetradingminds.com</a></p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
 
       <h2>11. Policy Updates</h2>
       <p>The Trading Minds may update this policy when required. The applicable policy and any changes will be communicated in accordance with applicable law.</p>

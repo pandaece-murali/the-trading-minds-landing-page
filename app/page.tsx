@@ -34,9 +34,10 @@ const PAYMENT_URL =
   "https://pages.razorpay.com/pl_TyPQCN4Lv2aGac/view";
 
 const WHATSAPP_NUMBER =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "917483670128";
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "918951456331";
 
-const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}`;
+const whatsappMessage = "Hi, I have a question about The Trading Minds webinar. Please help me.";
+const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
 
 const galleryImages = ["t9", "t8", "t4", "t3", "s3", "s1", "s", "s4", "DSC_0032"];
 
@@ -433,7 +434,7 @@ export default function Home() {
           <p className="support-label">Support:</p>
           <a className="support-contact support-whatsapp" href={whatsappLink} target="_blank" rel="noopener noreferrer">
             <span className="whatsapp-mark" aria-hidden="true"><MessageCircle /><Phone /></span>
-            WhatsApp +91 7483670128
+            WhatsApp +91 8951456331
           </a>
           <a className="support-contact" href="mailto:contact@thetradingminds.com">
             <Mail size={23} aria-hidden="true" />contact@thetradingminds.com
@@ -449,7 +450,7 @@ export default function Home() {
             <Image src="/images/logo.png" alt="The Trading Minds" width={52} height={70} />
           </div>
           <div className="footer-company">
-            <p>Trending Trading Minds Private Limited · SEBI Registered Research Analyst – INH000023700 · BSE Enlistment No. – 6804 · Contact Person: Madhuri Dinesh · Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601 · Email: contact@thetradingminds.com · Phone: +91 7483670128 · Website: thetradingminds.com</p>
+            <p>Trending Trading Minds Private Limited · SEBI Registered Research Analyst – INH000023700 · BSE Enlistment No. – 6804 · Contact Person: Madhuri Dinesh · Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601 · Email: contact@thetradingminds.com · Phone: +91 8951456331 · Website: thetradingminds.com</p>
           </div>
           <div className="disclaimer">
             <div className="disclaimer-block">

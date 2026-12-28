@@ -100,7 +100,7 @@ export default function PrivacyPage() {
       <p><strong>The Trading Minds</strong></p>
       <p>Email: contact@thetradingminds.com</p>
       <p>Contact Person: Madhuri Dinesh</p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
       <p>Privacy / Grievance Contact: Anushruth Manchi, Grievance Officer</p>
       <p>Grievance Email: <a href="mailto:grievance@thetradingminds.com">grievance@thetradingminds.com</a></p>
       <p>Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601</p>

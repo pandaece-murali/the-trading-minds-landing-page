@@ -75,7 +75,7 @@ export default function RiskDisclosurePage() {
       <p><strong>The Trading Minds</strong></p>
       <p>Email: <a href="mailto:contact@thetradingminds.com">contact@thetradingminds.com</a></p>
       <p>Contact Person: Madhuri Dinesh</p>
-      <p>Phone: +91 7483670128</p>
+      <p>Phone: +91 8951456331</p>
       <p>Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601</p>
       <p>Business Hours: Monday to Saturday, 10:00 AM to 7:00 PM IST.</p>
       <h2>Standard Risk Warning</h2>

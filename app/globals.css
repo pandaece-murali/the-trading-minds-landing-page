@@ -939,9 +939,18 @@ button {
 }
 
 .day-number {
-  font-size: 15.7px;
-  color: var(--navy);
+  font-size: 14px;
+  color: #ffffff;
   font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #F5A623 0%, #E87824 100%);
+  border: 1px solid #E87824;
+  border-radius: 8px 8px 8px 2px;
+  padding: 8px 13px;
+  box-shadow: 0 5px 12px #E8782438;
+  position: relative;
+  isolation: isolate;
 }
 
 .day-date {

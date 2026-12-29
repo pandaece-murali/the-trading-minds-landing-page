@@ -71,7 +71,7 @@ const faqs = [
 const days = [
   {
     number: "Day 1",
-    date: "10 January",
+    date: "18 January",
     time: "7:30 PM",
     title: "Market Basics",
     topics: [
@@ -82,7 +82,7 @@ const days = [
   },
   {
     number: "Day 2",
-    date: "11 January",
+    date: "19 January",
     time: "7:30 PM",
     title: "Charts & Risk",
     topics: [
@@ -93,7 +93,7 @@ const days = [
   },
   {
     number: "Day 3",
-    date: "12 January",
+    date: "20 January",
     time: "9:00 AM ಮತ್ತು 7:30 PM",
     title: "Practice & Mindset",
     topics: [
@@ -207,8 +207,8 @@ export default function Home() {
     <main>
       <div className="top-marquee">
         <div className="top-marquee-track">
-          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10 Jan: 7:30 PM IST · 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
-          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 10 Jan: 7:30 PM IST · 11 Jan: 7:30 PM IST · 12 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 18 Jan: 7:30 PM IST · 19 Jan: 7:30 PM IST · 20 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
+          <span className="top-marquee-copy" aria-hidden="true"><strong className="webinar-highlight">3-Day Educational Webinar · Kannada &amp; English</strong> · 18 Jan: 7:30 PM IST · 19 Jan: 7:30 PM IST · 20 Jan: 9:00 AM &amp; 7:30 PM IST · Live on Zoom · <span className="fee-marquee">Fee <del>₹499</del> <strong>₹99</strong></span></span>
         </div>
       </div>
 
@@ -253,7 +253,7 @@ export default function Home() {
             </p>
 
             <div className="hero-info">
-              <div><CalendarDays /><span><strong>Webinar schedule:</strong><br />10th Jan – 7:30 PM IST<br />11th Jan – 7:30 PM IST<br />12th Jan – 9:00 AM &amp; 7:30 PM IST</span></div>
+              <div><CalendarDays /><span><strong>Webinar schedule:</strong><br />18th Jan – 7:30 PM IST<br />19th Jan – 7:30 PM IST<br />20th Jan – 9:00 AM &amp; 7:30 PM IST</span></div>
               <div><Video /><span><strong>Join online:</strong> Live on Zoom</span></div>
             </div>
 
@@ -450,7 +450,7 @@ export default function Home() {
             <Image src="/images/logo.png" alt="The Trading Minds" width={52} height={70} />
           </div>
           <div className="footer-company">
-            <p>Trending Trading Minds Private Limited · SEBI Registered Research Analyst – INH000023700 · BSE Enlistment No. – 6804 · Contact Person: Madhuri Dinesh · Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601 · Email: contact@thetradingminds.com · Phone: +91 8951456331 · Website: thetradingminds.com</p>
+            <p>Trending Trading Minds Private Limited · SEBI Registered Research Analyst – INH000023700 · BSE Enlistment No. – 6804 · Contact Person: Madhuri Dinesh · Registered Office: No. 36, Ayappa Colony, Davangere, Harihar, Davanagere, Karnataka – 577601 · Email: contact@thetradingminds.com · Phone: +91 8951456331</p>
           </div>
           <div className="disclaimer">
             <div className="disclaimer-block">
@@ -482,7 +482,7 @@ export default function Home() {
       <div className="mobile-sticky">
         <div className="fixed-cta-details">
           <span className="fixed-cta-title"><span className="webinar-highlight">3-Day Webinar · Kannada &amp; English</span></span>
-          <div><CalendarDays size={16} aria-hidden="true" /><span>10–12 Jan 2027</span></div>
+          <div><CalendarDays size={16} aria-hidden="true" /><span>18–20 Jan 2027</span></div>
         </div>
         <RegisterButton icon={ArrowRight} iconTone="coral">Join Now · ₹99</RegisterButton>
       </div>

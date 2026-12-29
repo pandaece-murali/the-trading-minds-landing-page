@@ -47,25 +47,21 @@ const communities = [
 const learningBenefits = [
   "Recording of 3 sessions will be provided which covers fundamentals & technicals",
   "1 week of tool access which would be taught in 2nd Session",
-  'Free PDF of "Profitable Trader", a book launched by Trading minds which talks about key attributes one needs to follow to win the market',
+  'Free PDF of "Profitable Trader", a book about key attributes one needs to follow to win the market',
 ];
 
 export default function ThankYouPage() {
   return (
     <main className="thanks-page">
       <header className="thanks-header">
-        <a className="thanks-brand" href="#top" aria-label="The Trading Minds">
+        <a className="thanks-brand" href="#top" aria-label="Back to top">
           <Image
             src="/images/logo.png"
-            alt="The Trading Minds Logo"
+            alt="Logo"
             width={64}
             height={64}
             priority
           />
-          <span>
-            <strong>THE TRADING MINDS</strong>
-            <small>Learn. Understand. Trade with Discipline.</small>
-          </span>
         </a>
         <nav className="thanks-nav" aria-label="Page navigation">
           <a href="#communities">Community</a>
@@ -82,7 +78,7 @@ export default function ThankYouPage() {
           <p className="thanks-kicker">Seat Reserved Successfully</p>
           <h1 id="thanks-title">Registration Confirmed!</h1>
           <p className="thanks-lead">
-            You&apos;re officially registered for The Trading Minds Webinar.
+            You&apos;re officially registered for the webinar.
           </p>
           <p className="thanks-description">
             Your seat has been successfully reserved. We&apos;re excited to have you with us!
@@ -92,9 +88,9 @@ export default function ThankYouPage() {
               <CalendarDays aria-hidden="true" />
               <span>
                 <small>Dates &amp; times</small>
-                <strong>10th Jan – 7:30 PM IST</strong>
-                <strong>11th Jan – 7:30 PM IST</strong>
-                <strong>12th Jan – 9:00 AM &amp; 7:30 PM IST</strong>
+                <strong>18th Jan – 7:30 PM IST</strong>
+                <strong>19th Jan – 7:30 PM IST</strong>
+                <strong>20th Jan – 9:00 AM &amp; 7:30 PM IST</strong>
               </span>
             </article>
             <article>
@@ -143,7 +139,7 @@ export default function ThankYouPage() {
           <div className="thanks-learn-copy">
             <p className="thanks-kicker">TAKE THE NEXT STEP</p>
             <h2 id="learn-title">Want to Go Further?</h2>
-            <p>The webinar is just the beginning. Continue your learning journey with The Trading Minds for just</p>
+            <p>The webinar is just the beginning. Continue your learning journey for just</p>
             <div className="thanks-price"><strong>₹499</strong><span>One-Time</span></div>
             <div className="thanks-value-tags"><span>ONE-TIME ACCESS</span><span>LIFETIME VALUE</span></div>
             <a className="thanks-action-button thanks-learn-button" href="https://pages.razorpay.com/pl_TlPcE3dkneJwc9/view" target="_blank" rel="noreferrer">
@@ -156,7 +152,7 @@ export default function ThankYouPage() {
             ))}
           </ul>
         </div>
-        <div className="thanks-stats" aria-label="The Trading Minds community statistics">
+        <div className="thanks-stats" aria-label="Community statistics">
           <div><strong>50,000+</strong><span>LEARNERS TRUST US</span></div>
           <div><strong>4.8 ★</strong><span>GOOGLE RATING</span></div>
           <div><strong>30+</strong><span>YEARS OF EXPERIENCE</span></div>
@@ -170,7 +166,7 @@ export default function ThankYouPage() {
           <p>Have a question about the webinar or your registration? Our team is here to help.</p>
         </div>
         <div className="thanks-support-grid">
-          <a href="https://wa.me/918951456331?text=Hi%2C%20I%20have%20a%20question%20about%20The%20Trading%20Minds%20webinar.%20Please%20help%20me." target="_blank" rel="noreferrer">
+          <a href="https://wa.me/918951456331?text=Hi%2C%20I%20have%20a%20question%20about%20the%20webinar.%20Please%20help%20me." target="_blank" rel="noreferrer">
             <MessageCircle aria-hidden="true" />
             <span><small>WhatsApp</small><strong>+91 8951456331</strong><em>Chat with Us</em></span>
             <ArrowRight aria-hidden="true" />
@@ -188,7 +184,7 @@ export default function ThankYouPage() {
       </section>
 
       <footer className="thanks-footer">
-        <p>©2026 The Trading Minds Pvt. Ltd. All rights reserved.</p>
+        <p>©2026 All rights reserved.</p>
         <p>SEBI Registered Research Analyst · Reg. No. INH000023700</p>
       </footer>
     </main>
